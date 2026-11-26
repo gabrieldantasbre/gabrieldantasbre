@@ -1,121 +1,66 @@
 <!-- markdownlint-disable MD013 MD033 MD041 -->
-<div align="center">
+![Gabriel Dantas — QA, automação e infraestrutura](.github/assets/profile-header.svg)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:12304a,100:0891b2&height=210&section=header&text=Gabriel%20Dantas&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=DevOps%20%7C%20QA%20and%20Automation%20%7C%20Infrastructure&descAlignY=61&descSize=17" alt="Gabriel Dantas" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/gabrieldantasbre/">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/gabrieldantasbre?tab=repositories">Repositórios</a>
+  &nbsp; · &nbsp;
+  <a href="#projetos-em-destaque">Projetos em destaque</a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=22D3EE&center=true&vCenter=true&width=580&lines=Building+the+bridge+between+Dev+and+Ops;Quality+Assurance+%26+Automation;Infrastructure+%26+Continuous+Learning)](https://github.com/gabrieldantasbre)
+## Sobre mim
 
-[![LinkedIn](.github/assets/linkedin.svg)](https://www.linkedin.com/in/gabrieldantasbre/)
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabrieldantasbre)
+Sou estudante de **Gestão da Tecnologia da Informação na Fatec** e estagiário de TI. Atuo com QA, automação de tarefas e infraestrutura, conectando o que aprendo aos problemas do dia a dia.
 
-</div>
+Meu próximo passo é DevOps: aprofundar em pipelines, containers e observabilidade para entender melhor todo o caminho entre desenvolver, testar e operar um sistema.
 
----
+- **Na prática:** testes de software, diagnóstico de infraestrutura e evolução de sistemas.
+- **Nos estudos:** CI/CD, cloud, infraestrutura como código e monitoramento.
+- **No trabalho:** melhoria contínua, organização e entregas mais confiáveis.
 
-## ⚡ About me
+## Projetos em destaque
 
-Estudante de Gestão da Tecnologia da Informação na Fatec e estagiário de TI, com atuação em QA, automação, infraestrutura e evolução de sistemas. Direciono meus estudos para **DevOps**, conectando desenvolvimento, qualidade e operações para entregas mais confiáveis.
+### [SGCP · Gestão para clínicas podológicas ↗](https://github.com/gabrieldantasbre/sgcp-saas)
 
-```yaml
-profile:
-  focus: DevOps
-  experience: [QA, Automation, IT Infrastructure]
-  learning: [CI/CD, Containers, Cloud, Observability, IaC]
-  mindset: Continuous Improvement
-```
+Do agendamento à gestão da clínica: aplicação full-stack com portal do paciente, prontuários, financeiro e estoque. Desenvolvida como base para uma futura solução SaaS.
 
-## 🛠️ DevOps Toolbox
+`JavaScript` `Node.js` `Express` `PostgreSQL`
 
-<div align="center">
+Autenticação e permissões por perfil · Migrações e backups · Verificações automatizadas · Interface responsiva e acessível
 
-| Languages | Infrastructure & Version Control | Backend & Databases |
-| :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=python,js,html,css,cpp,java,php&theme=dark&perline=4" alt="Programming languages" /> | <img src="https://skillicons.dev/icons?i=git,github,linux,windows&theme=dark&perline=4" alt="Infrastructure tools" /> | <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,sqlite&theme=dark&perline=4" alt="Backend tools" /> |
+| Mais projetos | O que explorei | Stack |
+| :--- | :--- | :--- |
+| [AutoClicker](https://github.com/gabrieldantasbre/AutoClicker-KIVY) | Automação de cliques e tarefas repetitivas em uma aplicação desktop. | Python · Kivy |
+| [Sistema de Login](https://github.com/gabrieldantasbre/SistemaDeLogin) | Interfaces gráficas e fluxos de acesso em uma interface de autenticação. | Python · Kivy |
 
-### DevOps learning roadmap
+## Tecnologias
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,terraform,aws,prometheus,grafana&theme=dark&perline=7" alt="DevOps technologies being studied" />
+### Desenvolvimento e automação
 
-</div>
+<img src="https://skillicons.dev/icons?i=python,js,nodejs,express,postgres,git,github,linux&theme=dark&perline=8" height="42" alt="Python, JavaScript, Node.js, Express, PostgreSQL, Git, GitHub e Linux" />
 
-## 🔄 DevOps Mindset
+### Aprofundando em DevOps
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,terraform,aws,prometheus,grafana&theme=dark&perline=7" height="42" alt="Em estudo: Docker, Kubernetes, GitHub Actions, Terraform, AWS, Prometheus e Grafana" />
 
-```mermaid
-flowchart LR
-    A[Plan] --> B[Code] --> C[Build] --> D[Test] --> E[Release] --> F[Deploy] --> G[Operate] --> H[Monitor] --> A
-```
+## Atividade no GitHub
 
-</div>
+<p align="center">
+  <img width="54%" src="https://github-readme-stats.vercel.app/api?username=gabrieldantasbre&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee&text_color=9bafc2&locale=pt-br&disable_animations=true&hide_rank=true" alt="Estatísticas públicas do GitHub de Gabriel Dantas" />
+  <img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrieldantasbre&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=9bafc2&locale=pt-br&disable_animations=true" alt="Linguagens mais usadas nos repositórios públicos" />
+</p>
 
-Foco atual: testes de software, automação de tarefas, diagnóstico de infraestrutura e versionamento. Próximos passos: pipelines CI/CD, containers, infraestrutura como código e monitoramento.
+<details>
+<summary>Ver minhas contribuições em movimento</summary>
 
-## 🚀 Featured Projects
-
-### [SGCP — Sistema de Gestão para Clínica Podológica](https://github.com/gabrieldantasbre/sgcp-saas)
-
-Aplicação full-stack de gestão clínica, desenvolvida como base para uma futura solução SaaS.
-
-- Portal do paciente e painel de gestão interna.
-- Agenda, prontuários, atendimento, financeiro e estoque.
-- API REST, autenticação e permissões por perfil.
-- Migrações de banco, backups e rotinas de verificação automatizada.
-- Interface responsiva, acessibilidade e temas claro e escuro.
-
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs)
-![Express](https://img.shields.io/badge/Express-0D1117?style=flat-square&logo=express)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql)
-
-### [AutoClicker — Kivy](https://github.com/gabrieldantasbre/AutoClicker-KIVY)
-
-Aplicação desktop voltada à automação de cliques e tarefas repetitivas.
-
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python)
-![Kivy](https://img.shields.io/badge/Kivy-0D1117?style=flat-square)
-
-### [Sistema de Login](https://github.com/gabrieldantasbre/SistemaDeLogin)
-
-Projeto de interface de autenticação com Python e Kivy, explorando interfaces gráficas e fluxos de acesso.
-
-![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python)
-![Kivy](https://img.shields.io/badge/Kivy-0D1117?style=flat-square)
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-<table>
-<tr>
-<td align="center"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=gabrieldantasbre&show_icons=true&theme=github_dark&border_color=22D3EE&title_color=22D3EE&icon_color=22D3EE" alt="GitHub statistics" /></td>
-<td align="center"><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrieldantasbre&layout=donut&langs_count=8&theme=github_dark&border_color=22D3EE&title_color=22D3EE" alt="Most used languages" /></td>
-</tr>
-</table>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=gabrieldantasbre&bg_color=0d1117&color=22d3ee&line=0891b2&point=ffffff&area=true&hide_border=false&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
-
-</div>
-
-## 🐍 Contribution Snake
-
-<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabrieldantasbre/gabrieldantasbre/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gabrieldantasbre/gabrieldantasbre/output/github-contribution-grid-snake.svg" />
-  <img width="95%" alt="Animated contribution snake" src="https://raw.githubusercontent.com/gabrieldantasbre/gabrieldantasbre/output/github-contribution-grid-snake.svg" />
+  <img width="100%" alt="Animação das contribuições no GitHub" src="https://raw.githubusercontent.com/gabrieldantasbre/gabrieldantasbre/output/github-contribution-grid-snake.svg" />
 </picture>
-</div>
+
+</details>
 
 ---
 
-<div align="center">
-
-**Automate. Test. Deploy. Improve.**
-
-[![LinkedIn](.github/assets/linkedin.svg)](https://www.linkedin.com/in/gabrieldantasbre/)
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,100:0d1117&height=100&section=footer" alt="" />
-
-</div>
+<p align="center"><sub>Aprender. Automatizar. Testar. Evoluir.</sub></p>
